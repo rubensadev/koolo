@@ -1,6 +1,6 @@
 module github.com/hectorgimenez/koolo
 
-go 1.23
+go 1.24.0
 
 require (
 	github.com/billgraziano/dpapi v0.5.0
@@ -13,7 +13,7 @@ require (
 	github.com/otiai10/copy v1.14.0
 	golang.ngrok.com/ngrok v1.13.0
 	golang.org/x/sync v0.10.0
-	golang.org/x/sys v0.28.0
+	golang.org/x/sys v0.38.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -27,7 +27,7 @@ require (
 
 require (
 	git.wow.st/gmp/jni v0.0.0-20210610011705-34026c7e22d0 // indirect
-	github.com/expr-lang/expr v1.16.9 // indirect
+	github.com/expr-lang/expr v1.17.7 // indirect
 	github.com/go-rod/rod v0.116.2
 	github.com/go-stack/stack v1.8.1 // indirect
 	github.com/google/uuid v1.6.0
@@ -40,9 +40,9 @@ require (
 	github.com/pkg/errors v0.9.1 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.ngrok.com/muxado/v2 v2.0.1 // indirect
-	golang.org/x/crypto v0.31.0 // indirect
-	golang.org/x/net v0.30.0 // indirect
-	golang.org/x/term v0.27.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/term v0.37.0 // indirect
 	google.golang.org/protobuf v1.35.1 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
